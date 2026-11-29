@@ -19,6 +19,46 @@ const SKILLS = {
 /* thumb: a real image shown on the project card. Projects without a real image show no thumbnail. */
 const PROJECTS = [
   {
+    id: "project-ai-developer-survey",
+    title: "Developer Attitudes Toward AI Tools",
+    tag: "Data analysis, AI developer survey",
+    thumb: { src: "projects/ai-developer-survey-analysis/slide-preview.svg", alt: "Slide preview summarizing workplace AI guidance, developer sentiment, and verification findings" },
+    summary: "An independent analysis of the Stack Overflow 2026 Developer Survey, examining how workplace AI practices relate to sentiment, adoption, trust, and output verification.",
+    overview: "I analyzed a 30,903-row survey extract to investigate which workplace AI practices align with favorable developer attitudes and careful use of AI-generated output. The analysis moved beyond raw comparisons by probing usage intensity, respondent and employer characteristics, alternative outcome definitions, and published survey counts. The result is a business-focused recommendation grounded in the limits of the survey rather than a causal claim.",
+    objective: "Identify workplace adoption practices and product experiences that align with favorable sentiment and careful review of AI-generated output.",
+    tools: ["Python 3.12", "Pandas", "Statsmodels", "SciPy", "Statistical analysis", "Data visualization"],
+    contrib: [
+      "Profiled the survey extract and used item-specific denominators to avoid mixing respondent bases.",
+      "Compared workplace approaches using cross-tabulations, stratification, sensitivity checks, and usage-adjusted logistic regression.",
+      "Verified 70 of 70 published category counts across 10 survey questions and independently checked the slide figures.",
+      "Translated the findings into a product and rollout recommendation while documenting uncertainty and limitations."
+    ],
+    concepts: [
+      "Survey data cleaning and missing-data handling",
+      "Cross-tabulation and stratified analysis",
+      "Confounding, mediation, and alternative denominators",
+      "Logistic regression and average marginal effects",
+      "Confidence intervals, sensitivity checks, and independent verification",
+      "Observational-study limitations and causal interpretation"
+    ],
+    learn: [
+      "A raw group difference can narrow substantially once differences in usage intensity are investigated.",
+      "Usage may be a confounder, a mediator, or a proxy for other organizational differences; cross-sectional data cannot distinguish these explanations.",
+      "A defensible business recommendation should show both raw and adjusted results and state what the evidence cannot prove."
+    ],
+    docs: [
+      { label: "Project overview", href: "projects/ai-developer-survey-analysis/README.md" },
+      { label: "Detailed analysis audit", href: "projects/ai-developer-survey-analysis/AI_Developer_Survey_Analysis_Audit.md" },
+      { label: "Reflection", href: "projects/ai-developer-survey-analysis/AI_Developer_Survey_Reflection.md" },
+      { label: "Slide preview (SVG)", href: "projects/ai-developer-survey-analysis/slide-preview.svg" }
+    ],
+    links: [
+      { label: "GitHub project folder", href: "https://github.com/Slash707/omar-portfolio/tree/main/projects/ai-developer-survey-analysis" },
+      { label: "Published survey results", href: "https://survey.stackoverflow.co/2026/ai/data" }
+    ],
+    media: []
+  },
+  {
     id: "project-robotics",
     title: "International Robotics Competitions",
     tag: "Robotics, high school",

@@ -17,6 +17,12 @@ portfolio/
   assets/projects/      your project photos
 ```
 
+## Featured analysis project
+
+**[Developer Attitudes Toward AI Tools](projects/ai-developer-survey-analysis/README.md)**
+
+An independent analysis of the Stack Overflow Developer Survey 2026, examining workplace AI guidance, developer sentiment, adoption, trust, and output verification. The folder includes the project overview, detailed analysis audit, reflection, and a slide preview.
+
 ## Run it in VS Code
 1. File > Open Folder > select `portfolio`.
 2. Install the **Live Server** extension, right-click `index.html`, choose **Open with Live Server**.

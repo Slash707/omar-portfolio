@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Guidance aligns with higher AI favorability; measurement does not</title>
+<desc id="desc">A summary of the Stack Overflow Developer Survey 2026 analysis, comparing developer sentiment, AI use, trust and verification.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09182c"/><stop offset="1" stop-color="#102b46"/></linearGradient>
+  <linearGradient id="teal" x1="0" x2="1"><stop offset="0" stop-color="#12b8aa"/><stop offset="1" stop-color="#4dd6bf"/></linearGradient>
+  <linearGradient id="blue" x1="0" x2="1"><stop offset="0" stop-color="#477fe8"/><stop offset="1" stop-color="#83aaff"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#020914" flood-opacity=".18"/></filter>
+  <style>
+    .font{font-family:Inter,Arial,sans-serif}
+    .eyebrow{font-size:17px;font-weight:700;letter-spacing:2.5px;fill:#a9c2d9}
+    .headline{font-size:43px;font-weight:700;fill:#f7fbff}
+    .sub{font-size:20px;fill:#c4d4e2}
+    .panel{fill:#f8fbff;stroke:#dce7f1;stroke-width:1.5}
+    .paneltitle{font-size:17px;font-weight:700;letter-spacing:1.1px;fill:#1b344d}
+    .label{font-size:18px;font-weight:600;fill:#233d56}
+    .muted{font-size:15px;fill:#70859a}
+    .metric{font-size:39px;font-weight:700;fill:#102c43}
+    .metricTeal{font-size:39px;font-weight:700;fill:#119c91}
+    .smallmetric{font-size:26px;font-weight:700;fill:#17334c}
+    .white{fill:#fff}
+    .foot{font-size:14px;fill:#5f7488}
+  </style>
+</defs>
+<rect width="1600" height="900" fill="#eef3f8"/>
+<rect width="1600" height="218" fill="url(#bg)"/>
+<circle cx="79" cy="61" r="8" fill="#32c4b6"/>
+<text class="font eyebrow" x="103" y="67">STACK OVERFLOW DEVELOPER SURVEY 2026  /  BUSINESS ANALYSIS</text>
+<text class="font headline" x="64" y="132">Guidance aligns with higher AI favorability;</text>
+<text class="font headline" x="64" y="183">measurement does not.</text>
+<text class="font sub" x="1040" y="181">Association, not causation</text>
+
+<!-- sentiment panel -->
+<rect class="panel" x="64" y="252" width="790" height="350" rx="22" filter="url(#shadow)"/>
+<text class="font paneltitle" x="96" y="293">FAVORABLE SENTIMENT BY WORKPLACE APPROACH</text>
+<text class="font muted" x="96" y="323">Raw share of AI users at work with favorable sentiment</text>
+<text class="font label" x="96" y="378">Approved tools + guidance</text>
+<rect x="365" y="353" width="350" height="28" rx="14" fill="#e6edf4"/>
+<rect x="365" y="353" width="241.9" height="28" rx="14" fill="url(#teal)"/>
+<text class="font metric" x="748" y="380">69.1%</text>
+<text class="font label" x="96" y="448">Optional / individual-led</text>
+<rect x="365" y="423" width="350" height="28" rx="14" fill="#e6edf4"/>
+<rect x="365" y="423" width="211.4" height="28" rx="14" fill="url(#blue)"/>
+<text class="font metric" x="748" y="450">60.4%</text>
+<text class="font label" x="96" y="518">Measured in performance</text>
+<rect x="365" y="493" width="350" height="28" rx="14" fill="#e6edf4"/>
+<rect x="365" y="493" width="209.7" height="28" rx="14" fill="#d99c43"/>
+<text class="font metric" x="748" y="520">59.9%</text>
+<rect x="96" y="548" width="720" height="36" rx="10" fill="#e7f5f2"/>
+<text class="font label" x="113" y="572" style="font-size:16px">Guidance vs optional: +8.7 pp raw  →  +5.9 pp after usage + other controls</text>
+
+<!-- usage panel -->
+<rect class="panel" x="882" y="252" width="654" height="350" rx="22" filter="url(#shadow)"/>
+<text class="font paneltitle" x="914" y="293">DAILY AI USE IS HIGHEST WHERE USE IS MEASURED</text>
+<text class="font muted" x="914" y="323">Daily users, by reported workplace approach</text>
+<text class="font label" x="914" y="378">Guidance</text>
+<text class="font smallmetric" x="1438" y="380" text-anchor="end">79.7%</text>
+<rect x="914" y="393" width="520" height="16" rx="8" fill="#e6edf4"/><rect x="914" y="393" width="414.4" height="16" rx="8" fill="url(#teal)"/>
+<text class="font label" x="914" y="454">Optional</text>
+<text class="font smallmetric" x="1438" y="456" text-anchor="end">69.2%</text>
+<rect x="914" y="469" width="520" height="16" rx="8" fill="#e6edf4"/><rect x="914" y="469" width="359.8" height="16" rx="8" fill="url(#blue)"/>
+<text class="font label" x="914" y="530">Measured</text>
+<text class="font smallmetric" x="1438" y="532" text-anchor="end">87.7%</text>
+<rect x="914" y="545" width="520" height="16" rx="8" fill="#e6edf4"/><rect x="914" y="545" width="456.0" height="16" rx="8" fill="#d99c43"/>
+<text class="font muted" x="914" y="584">Yet measured vs optional is −6.9 pp in the usage-adjusted sentiment model.</text>
+
+<!-- verification strip -->
+<rect class="panel" x="64" y="625" width="1472" height="126" rx="20" filter="url(#shadow)"/>
+<text class="font paneltitle" x="96" y="662">HOW RESPONDENTS CHECK AI OUTPUT</text>
+<text class="font metricTeal" x="96" y="716">76.5%</text><text class="font label" x="230" y="704">Run it locally</text><text class="font muted" x="230" y="728">before using it</text>
+<line x1="540" y1="675" x2="540" y2="728" stroke="#dbe5ef" stroke-width="2"/>
+<text class="font metricTeal" x="580" y="716">63.9%</text><text class="font label" x="714" y="704">Compare with</text><text class="font muted" x="714" y="728">codebase context</text>
+<line x1="1015" y1="675" x2="1015" y2="728" stroke="#dbe5ef" stroke-width="2"/>
+<text class="font metricTeal" x="1055" y="716">53.0%</text><text class="font label" x="1189" y="704">Inspect tests /</text><text class="font muted" x="1189" y="728">security implications</text>
+
+<!-- recommendation -->
+<rect x="64" y="773" width="1472" height="76" rx="18" fill="#dff4ef"/>
+<text class="font" x="96" y="803" font-size="15" font-weight="700" fill="#0a9286" letter-spacing="1.5">RECOMMENDATION</text>
+<text class="font" x="96" y="833" font-size="22" font-weight="700" fill="#17334c">Pair practical team guidance with review-first workflows; make context and verification easy, not usage quotas.</text>
+<text class="font foot" x="64" y="878">Voluntary, cross-sectional survey; sentiment item reflects AI users at work. Usage may be a confounder or mediator. Published source: survey.stackoverflow.co/2026/ai/data</text>
+</svg>
